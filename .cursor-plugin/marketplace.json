@@ -1,0 +1,7 @@
+{
+  "name": "rezumate",
+  "owner": { "name": "RedRooster Technologies Inc." },
+  "plugins": [
+    { "name": "rezumate", "source": "./plugins/rezumate" }
+  ]
+}

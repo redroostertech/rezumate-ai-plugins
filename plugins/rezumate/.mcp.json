@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rezumate": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:redroostertech/rezumate-ai-plugins"
+      ]
+    }
+  }
+}

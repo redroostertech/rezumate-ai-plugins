@@ -1,0 +1,15 @@
+{
+  "name": "gemini-rezumate",
+  "version": "0.1.0",
+  "description": "Your RezuMate career record in Gemini CLI: read-only tools and a skill for resumes, reviews, cover letters and interview answers.",
+  "mcpServers": {
+    "rezumate": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:redroostertech/rezumate-ai-plugins"
+      ]
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

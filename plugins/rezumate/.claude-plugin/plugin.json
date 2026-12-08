@@ -1,0 +1,9 @@
+{
+  "name": "rezumate",
+  "version": "0.1.0",
+  "description": "Your RezuMate career record in Claude Code: read-only tools and a skill for resumes, reviews, cover letters and interview answers grounded in what you actually did.",
+  "author": { "name": "RedRooster Technologies Inc." },
+  "homepage": "https://rezumate.io",
+  "license": "UNLICENSED",
+  "keywords": ["resume", "career", "mcp", "rezumate"]
+}

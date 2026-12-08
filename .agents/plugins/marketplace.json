@@ -1,0 +1,19 @@
+{
+  "name": "rezumate",
+  "interface": {
+    "displayName": "RezuMate"
+  },
+  "plugins": [
+    {
+      "name": "rezumate",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rezumate"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

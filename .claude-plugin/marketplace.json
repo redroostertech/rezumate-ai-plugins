@@ -1,0 +1,12 @@
+{
+  "name": "rezumate",
+  "owner": { "name": "RedRooster Technologies Inc." },
+  "metadata": { "description": "RezuMate plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "rezumate",
+      "source": "./plugins/rezumate",
+      "description": "Your RezuMate career record in Claude Code: read-only tools plus a skill for resumes, reviews and interview answers."
+    }
+  ]
+}

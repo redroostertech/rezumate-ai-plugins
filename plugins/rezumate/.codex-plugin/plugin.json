@@ -1,0 +1,21 @@
+{
+  "name": "rezumate",
+  "version": "0.1.0",
+  "description": "Your RezuMate career record in Codex: read-only tools and a skill for resumes, reviews, cover letters and interview answers.",
+  "author": { "name": "RedRooster Technologies Inc.", "url": "https://rezumate.io" },
+  "homepage": "https://rezumate.io",
+  "license": "UNLICENSED",
+  "keywords": ["resume", "career", "mcp", "rezumate"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "RezuMate",
+    "shortDescription": "Your career record, read-only",
+    "longDescription": "Draft resumes, performance reviews, cover letters and interview answers from the accomplishments, goals and timeline you keep in RezuMate. Runs on this computer; nothing in your record is changed.",
+    "developerName": "RedRooster Technologies Inc.",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "websiteURL": "https://rezumate.io",
+    "defaultPrompt": ["Draft resume bullets from my RezuMate record for my current role"]
+  }
+}
